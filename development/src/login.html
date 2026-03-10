@@ -3,21 +3,53 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Online Student Portal | Home</title>
+    <title>Online Student Portal | Login</title>
+    <meta name="description" content="Login to the Online Student Portal.">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 </head>
 <body>
-    <header>
-        <h1>Online Student Portal</h1>
-        <p>Enter your credentials to access your dashboard</p>
-        <nav></nav>
-    </header>
-    <main>
+    <main class="login-container">
+        <article class="login-card">
+            <header class="login-header">
+                <h1>Online Student Portal</h1>
+                <p>Enter your credentials to access your dashboard</p>
+            </header>
+            <form id="login-form" action="./index.html" method="GET" class="login-form">
+                <fieldset>
+                    <legend class="visually-hidden">Login Credentials</legend>
+                    <div class="form-group">
+                        <label for="student-id">Student ID</label>
+                        <input type="text" id="student-id" name="student-id"
+                        autocomplete="username" required placeholder="e.g. 2026123"
+                        aria-describedby="student-id-format">
+                        <span id="student-id-format" class="helper-text">Enter your x digit student-id</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password"
+                        autocomplete="current-password" required placeholder="Enter your password">
+                        <span id="password-requirements" class="helper-text">Must be at least 8 characters</span>
+                    </div>
+                    <div class="form-options">
+                        <div class="remember-me">
+                            <input type="checkbox" id="remember-me" name="remember-me">
+                            <label for="remember-me">Remember me</label>
+                        </div>
+                        <a href="#" class="forgot-password">Forgot password?</a>
+                    </div>
 
+                    <button type="submit" class="login-button">Login</button>
+                </fieldset>
+            </form>
+            <footer class="login-footer">
+                <p>Need help?<a href="#">Contact Support</a></p>
+            </footer>
+        </article>
     </main>
-    <footer>
 
-    </footer>
     <script src="js/main.js"></script>
 </body>
 </html>

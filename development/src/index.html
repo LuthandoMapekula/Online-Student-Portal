@@ -4,19 +4,335 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Online Student Portal | Home</title>
+    <meta name="description" content="Access your courses, track your academic progress, and stay up to date with the latest year events.">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 </head>
 <body>
     <!-- Header Hidden for login page-->
-    <header>
-        <nav></nav>
+    <header class="site-header" role="banner">
+        <nav class="main-navigation" role="navigation" aria-label="Main navigation">
+            <!-- Mobile menu button (for responsive design) -->
+            <button class="mobile-menu-toggle" aria-expanded="false" aria-controls="main-menu" aria-label="Toggle navigation menu">
+                <span class="hamburger-icon"></span>
+            </button>
+
+            <!-- Primary Navigation -->
+            <ul class="nav-left" id="main-menu">
+                <li><a href="index.html" class="logo" aria-label="Student Portal Home">
+                    <span aria-hidden="true">Uni-ICON</span> Student Portal
+                </a></li>
+            </ul>
+
+            <!-- Secondary Navigation -->
+            <ul class="nav-right">
+                <li><a href="index.html" class="active" aria-current="page">Dashboard</a></li>
+                <li><a href="academic-record.html">Academic Record</a></li>
+                <li><a href="help-support.html">Help & Support</a></li>
+            </ul>
+
+            <!-- User menu (could be added) -->
+            <div class="user-menu">
+                <button class="user-menu-button" aria-expanded="false" aria-label="User menu">
+                    <span class="user-avatar" aria-hidden="true">👤</span>
+                    <span class="user-name">John Doe</span>
+                </button>
+            </div>
+        </nav>
+
     </header>
     <main>
+         <!-- Welcome Banner (visible on first visit) -->
+        <div class="welcome-banner" role="status" aria-label="Welcome message">
+            <p>Welcome back, John! You have <span class="notification-badge">2</span> new notifications.</p>
+        </div>
+
+        <!-- Hero and Calendar Section -->
+        <section class="dashboard-hero" aria-labelledby="hero-heading">
+            <div class="hero-content">
+                <h1 id="hero-heading">Welcome to Your Dashboard</h1>
+                <p class="hero-subtitle">Track your progress, manage your courses, and stay connected with your academic community.</p>
+                
+                <!-- Quick stats summary (mobile-friendly) -->
+                <div class="quick-stats" aria-label="Quick academic summary">
+                    <div class="stat-item">
+                        <span class="stat-label">Current GPA:</span>
+                        <span class="stat-value">3.8</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Credits:</span>
+                        <span class="stat-value">60</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="calendar-container" aria-labelledby="calendar-heading">
+                <div class="calendar-placeholder" role="img" aria-label="Academic calendar visualization">
+                    <!-- Calendar component would go here -->
+                    <time datetime="2024-09" class="current-month">September 2024</time>
+                    <div class="calendar-grid" role="grid" aria-label="Calendar grid">
+                        <!-- Calendar days would be dynamically generated -->
+                    </div>
+                </div>
+
+                <div class="upcoming-events" aria-labelledby="events-heading">
+                    <h2 id="events-heading" class="section-title">Upcoming Events</h2>
+                    <ul class="events-list" role="list">
+                        <li class="event-item" role="listitem">
+                            <time datetime="2024-09-01" class="event-date">Sep 1-7</time>
+                            <div class="event-details">
+                                <strong class="event-title">Orientation Week</strong>
+                                <span class="event-type">Welcome Event</span>
+                            </div>
+                        </li>
+                        <li class="event-item" role="listitem">
+                            <time datetime="2024-10-15" class="event-date">Oct 15-20</time>
+                            <div class="event-details">
+                                <strong class="event-title">Midterm Exams</strong>
+                                <span class="event-type">Examination</span>
+                            </div>
+                        </li>
+                        <li class="event-item" role="listitem">
+                            <time datetime="2024-11-30" class="event-date">Nov 30</time>
+                            <div class="event-details">
+                                <strong class="event-title">Project Submission</strong>
+                                <span class="event-type">Deadline</span>
+                            </div>
+                        </li>
+                        <li class="event-item" role="listitem">
+                            <time datetime="2024-12-10" class="event-date">Dec 10-20</time>
+                            <div class="event-details">
+                                <strong class="event-title">Final Exams</strong>
+                                <span class="event-type">Examination</span>
+                            </div>
+                        </li>
+                    </ul>
+                    <a href="#" class="view-all-link" aria-label="View all events">View Calendar →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Academic Progress Section -->
+        <section class="academic-progress" aria-labelledby="progress-heading">
+            <h2 id="progress-heading" class="section-title">Academic Progress</h2>
+            
+            <div class="progress-cards" role="list" aria-label="Academic metrics">
+                <article class="progress-card" role="listitem">
+                    <h3 class="progress-title">Current GPA</h3>
+                    <p class="progress-value" aria-label="Grade Point Average: 3.8 out of 4.0">3.8</p>
+                    <div class="progress-trend positive" aria-label="Trend: up by 0.2 points">↑ +0.2</div>
+                    <div class="progress-meter" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100" aria-label="GPA progress: 95% of target">
+                        <span class="meter-fill" style="width: 95%"></span>
+                    </div>
+                </article>
+
+                <article class="progress-card" role="listitem">
+                    <h3 class="progress-title">Degree Credits</h3>
+                    <p class="progress-value" aria-label="60 credits completed out of 120 required">60</p>
+                    <div class="progress-subtext">of 120 required</div>
+                    <div class="progress-meter" role="progressbar" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100" aria-label="Degree completion: 50%">
+                        <span class="meter-fill" style="width: 50%"></span>
+                    </div>
+                </article>
+
+                <article class="progress-card" role="listitem">
+                    <h3 class="progress-title">Current Year</h3>
+                    <p class="progress-value" aria-label="Second year student">2nd Year</p>
+                    <div class="progress-subtext">Bachelor of Science</div>
+                    <div class="progress-meter" role="progressbar" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100" aria-label="Year progress: 50% complete">
+                        <span class="meter-fill" style="width: 50%"></span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Current Modules Section -->
+        <section class="current-modules" aria-labelledby="modules-heading">
+            <header class="section-header">
+                <h2 id="modules-heading" class="section-title">Current Modules</h2>
+                <a href="#" class="view-all-link" aria-label="View all modules">View All →</a>
+            </header>
+
+            <div class="module-grid" role="list" aria-label="Enrolled modules">
+                <article class="module-card" role="listitem">
+                    <div class="module-header">
+                        <span class="module-badge math" aria-hidden="true">MATH</span>
+                        <h3 class="module-title">Calculus II</h3>
+                    </div>
+                    <div class="module-body">
+                        <p class="module-code" aria-label="Course code">MATH 201</p>
+                        <div class="module-progress">
+                            <div class="progress-label">
+                                <span>Progress</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="progress-meter" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="Course progress: 75% complete">
+                                <span class="meter-fill" style="width: 75%"></span>
+                            </div>
+                        </div>
+                        <p class="module-grade" aria-label="Current grade: 90 percent">
+                            <span class="grade-label">Current Grade:</span>
+                            <span class="grade-value">90%</span>
+                        </p>
+                    </div>
+                    <div class="module-footer">
+                        <a href="#" class="module-link" aria-label="View Calculus II details and materials">View Module →</a>
+                    </div>
+                </article>
+
+                <article class="module-card" role="listitem">
+                    <div class="module-header">
+                        <span class="module-badge physics" aria-hidden="true">PHY</span>
+                        <h3 class="module-title">Electromagnetism</h3>
+                    </div>
+                    <div class="module-body">
+                        <p class="module-code" aria-label="Course code">PHYS 201</p>
+                        <div class="module-progress">
+                            <div class="progress-label">
+                                <span>Progress</span>
+                                <span>60%</span>
+                            </div>
+                            <div class="progress-meter" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" aria-label="Course progress: 60% complete">
+                                <span class="meter-fill" style="width: 60%"></span>
+                            </div>
+                        </div>
+                        <p class="module-grade" aria-label="Current grade: 85 percent">
+                            <span class="grade-label">Current Grade:</span>
+                            <span class="grade-value">85%</span>
+                        </p>
+                    </div>
+                    <div class="module-footer">
+                        <a href="#" class="module-link" aria-label="View Electromagnetism details and materials">View Module →</a>
+                    </div>
+                </article>
+
+                <article class="module-card" role="listitem">
+                    <div class="module-header">
+                        <span class="module-badge chemistry" aria-hidden="true">CHEM</span>
+                        <h3 class="module-title">Organic Chemistry</h3>
+                    </div>
+                    <div class="module-body">
+                        <p class="module-code" aria-label="Course code">CHEM 201</p>
+                        <div class="module-progress">
+                            <div class="progress-label">
+                                <span>Progress</span>
+                                <span>45%</span>
+                            </div>
+                            <div class="progress-meter" role="progressbar" aria-valuenow="45" aria-valuemin="0" aria-valuemax="100" aria-label="Course progress: 45% complete">
+                                <span class="meter-fill" style="width: 45%"></span>
+                            </div>
+                        </div>
+                        <p class="module-grade" aria-label="Current grade: 80 percent">
+                            <span class="grade-label">Current Grade:</span>
+                            <span class="grade-value">80%</span>
+                        </p>
+                    </div>
+                    <div class="module-footer">
+                        <a href="#" class="module-link" aria-label="View Organic Chemistry details and materials">View Module →</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Recent Activity Section (new) -->
+        <section class="recent-activity" aria-labelledby="activity-heading">
+            <h2 id="activity-heading" class="section-title">Recent Activity</h2>
+            <ul class="activity-list" role="list">
+                <li class="activity-item" role="listitem">
+                    <span class="activity-icon" aria-hidden="true">📝</span>
+                    <div class="activity-details">
+                        <p class="activity-text">Assignment submitted: Problem Set 3</p>
+                        <time class="activity-time" datetime="2024-08-28T14:30">2 hours ago</time>
+                    </div>
+                </li>
+                <li class="activity-item" role="listitem">
+                    <span class="activity-icon" aria-hidden="true">📊</span>
+                    <div class="activity-details">
+                        <p class="activity-text">Grade posted: Midterm Exam - 87%</p>
+                        <time class="activity-time" datetime="2024-08-27T09:15">Yesterday</time>
+                    </div>
+                </li>
+                <li class="activity-item" role="listitem">
+                    <span class="activity-icon" aria-hidden="true">📅</span>
+                    <div class="activity-details">
+                        <p class="activity-text">New event: Study Group Session</p>
+                        <time class="activity-time" datetime="2024-08-26T16:00">2 days ago</time>
+                    </div>
+                </li>
+            </ul>
+        </section>
         
     </main>
-    <footer>
+    <footer class="site-footer" role="contentinfo">
+        <div class="footer-content">
+            <section class="footer-section" aria-labelledby="resources-heading">
+                <h3 id="resources-heading" class="footer-heading">Resources</h3>
+                <ul class="footer-links" role="list">
+                    <li><a href="#" aria-label="Academic calendar">Academic Calendar</a></li>
+                    <li><a href="#" aria-label="Course catalog">Course Catalog</a></li>
+                    <li><a href="#" aria-label="University library">Library</a></li>
+                    <li><a href="#" aria-label="Writing center">Writing Center</a></li>
+                </ul>
+            </section>
 
+            <section class="footer-section" aria-labelledby="support-heading">
+                <h3 id="support-heading" class="footer-heading">Support</h3>
+                <ul class="footer-links" role="list">
+                    <li><a href="#" aria-label="Contact us">Contact Us</a></li>
+                    <li><a href="#" aria-label="Frequently asked questions">FAQs</a></li>
+                    <li><a href="#" aria-label="Technical support">Technical Support</a></li>
+                    <li><a href="#" aria-label="Report an issue">Report an Issue</a></li>
+                </ul>
+            </section>
+
+            <section class="footer-section" aria-labelledby="social-heading">
+                <h3 id="social-heading" class="footer-heading">Connect With Us</h3>
+                <ul class="social-links" role="list">
+                    <li>
+                        <a href="#" aria-label="Follow us on Facebook" rel="noopener noreferrer">
+                            <span aria-hidden="true">Facebook</span> 
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" aria-label="Follow us on Twitter" rel="noopener noreferrer">
+                            <span aria-hidden="true">Twitter</span> 
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" aria-label="Follow us on Instagram" rel="noopener noreferrer">
+                            <span aria-hidden="true">Instagram</span> 
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" aria-label="Connect on LinkedIn" rel="noopener noreferrer">
+                            <span aria-hidden="true">LinkedIn</span> 
+                        </a>
+                    </li>
+                </ul>
+            </section>
+        </div>
+
+        <div class="footer-legal">
+            <p class="copyright">&copy; 2024 Online Student Portal. All rights reserved.</p>
+            <nav class="legal-links" aria-label="Legal links">
+                <ul role="list">
+                    <li><a href="#" aria-label="Privacy policy">Privacy Policy</a></li>
+                    <li><span class="separator" aria-hidden="true">|</span></li>
+                    <li><a href="#" aria-label="Terms of service">Terms of Service</a></li>
+                    <li><span class="separator" aria-hidden="true">|</span></li>
+                    <li><a href="#" aria-label="Cookie policy">Cookie Policy</a></li>
+                    <li><span class="separator" aria-hidden="true">|</span></li>
+                    <li><a href="#" aria-label="Accessibility statement">Accessibility</a></li>
+                </ul>
+            </nav>
+        </div>
     </footer>
+
+    <!-- Back to top button -->
+    <button class="back-to-top" aria-label="Back to top" hidden>TOP</button>
+
     <script src="js/main.js"></script>
 </body>
 </html>

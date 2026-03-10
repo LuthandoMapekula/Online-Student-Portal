@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Student Portal | Help & Support</title>
+    <meta name="description" content="Get help with your student portal, access FAQs, submit support tickets, and find resources for technical assistance.">
+    <meta name="keywords" content="student support, help desk, FAQs, technical support, contact">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Skip navigation link for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="site-header" role="banner">
+        <nav class="main-navigation" role="navigation" aria-label="Main navigation">
+            <!-- Mobile menu button -->
+            <button class="mobile-menu-toggle" aria-expanded="false" aria-controls="main-menu" aria-label="Toggle navigation menu">
+                <span class="hamburger-icon"></span>
+                <span class="hamburger-icon"></span>
+                <span class="hamburger-icon"></span>
+            </button>
+
+            <!-- Primary Navigation -->
+            <ul class="nav-left" id="main-menu">
+                <li><a href="index.html" class="logo" aria-label="Student Portal Home">
+                    <span class="logo-icon" aria-hidden="true">📚</span> 
+                    <span class="logo-text">Student Portal</span>
+                </a></li>
+            </ul>
+
+            <!-- Secondary Navigation -->
+            <ul class="nav-right">
+                <li><a href="index.html">Dashboard</a></li>
+                <li><a href="academic-record.html">Academic Record</a></li>
+                <li><a href="help-support.html" class="active" aria-current="page">Help & Support</a></li>
+            </ul>
+
+            <!-- User menu -->
+            <div class="user-menu">
+                <button class="user-menu-button" aria-expanded="false" aria-label="User menu" aria-haspopup="true">
+                    <span class="user-avatar" aria-hidden="true">👤</span>
+                    <span class="user-name">John Doe</span>
+                    <span class="dropdown-icon" aria-hidden="true">▼</span>
+                </button>
+                <ul class="user-dropdown" hidden>
+                    <li><a href="#">Profile</a></li>
+                    <li><a href="#">Settings</a></li>
+                    <li><a href="#">Logout</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content" role="main">
+        <!-- Welcome Banner -->
+        <div class="welcome-banner" role="status" aria-label="Welcome message">
+            <p>Welcome back, John! How can we help you today?</p>
+        </div>
+
+        <!-- Page Header -->
+        <div class="page-header">
+            <div class="header-content">
+                <h1 class="page-title">Help & Support</h1>
+                <p class="page-description">Find answers to common questions or get in touch with our support team.</p>
+            </div>
+            <div class="header-actions">
+                <button class="btn btn-secondary" aria-label="View your support tickets">
+                    <span aria-hidden="true">🎫</span> My Tickets
+                </button>
+            </div>
+        </div>
+
+        <!-- Quick Help Search -->
+        <section class="help-search" aria-labelledby="search-heading">
+            <h2 id="search-heading" class="visually-hidden">Search for help</h2>
+            <div class="search-container">
+                <form role="search" action="#" method="GET" class="search-form">
+                    <label for="help-search" class="visually-hidden">Search help articles</label>
+                    <div class="search-wrapper">
+                        <span class="search-icon" aria-hidden="true">🔍</span>
+                        <input type="search" 
+                               id="help-search" 
+                               name="q" 
+                               placeholder="Search for help articles, FAQs, or topics..."
+                               autocomplete="off"
+                               aria-label="Search help articles">
+                        <button type="submit" class="search-btn">Search</button>
+                    </div>
+                </form>
+                <p class="search-suggestions">Popular: grades, registration, password reset, technical issues</p>
+            </div>
+        </section>
+
+        <!-- Quick Support Categories -->
+        <section class="support-categories" aria-labelledby="categories-heading">
+            <h2 id="categories-heading" class="section-title">How can we help you?</h2>
+            
+            <div class="categories-grid" role="list" aria-label="Support categories">
+                <article class="category-card" role="listitem">
+                    <div class="category-icon" aria-hidden="true">🔧</div>
+                    <h3 class="category-title">Technical Support</h3>
+                    <p class="category-description">Login issues, portal access, browser problems</p>
+                    <a href="#" class="category-link" aria-label="Get technical support">Learn more →</a>
+                </article>
+
+                <article class="category-card" role="listitem">
+                    <div class="category-icon" aria-hidden="true">📚</div>
+                    <h3 class="category-title">Academic Questions</h3>
+                    <p class="category-description">Grades, courses, registration, transcripts</p>
+                    <a href="#" class="category-link" aria-label="Get academic support">Learn more →</a>
+                </article>
+
+                <article class="category-card" role="listitem">
+                    <div class="category-icon" aria-hidden="true">💰</div>
+                    <h3 class="category-title">Financial Aid</h3>
+                    <p class="category-description">Tuition, fees, scholarships, billing</p>
+                    <a href="#" class="category-link" aria-label="Get financial aid support">Learn more →</a>
+                </article>
+
+                <article class="category-card" role="listitem">
+                    <div class="category-icon" aria-hidden="true">👥</div>
+                    <h3 class="category-title">Student Services</h3>
+                    <p class="category-description">Counseling, health services, accommodations</p>
+                    <a href="#" class="category-link" aria-label="Access student services">Learn more →</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- FAQ Accordion Section -->
+        <section class="faq-section" aria-labelledby="faq-heading">
+            <h2 id="faq-heading" class="section-title">Frequently Asked Questions</h2>
+            
+            <div class="faq-categories">
+                <button class="faq-category-btn active" data-category="all">All</button>
+                <button class="faq-category-btn" data-category="account">Account</button>
+                <button class="faq-category-btn" data-category="grades">Grades</button>
+                <button class="faq-category-btn" data-category="technical">Technical</button>
+                <button class="faq-category-btn" data-category="registration">Registration</button>
+            </div>
+
+            <div class="faq-accordion" role="list" aria-label="Frequently asked questions">
+                <!-- Account FAQs -->
+                <details class="faq-item" open>
+                    <summary class="faq-question">
+                        <span class="faq-category-tag account">Account</span>
+                        How do I reset my password?
+                    </summary>
+                    <div class="faq-answer">
+                        <p>To reset your password:</p>
+                        <ol>
+                            <li>Click on the "Forgot Password" link on the login page</li>
+                            <li>Enter your student ID and registered email address</li>
+                            <li>Check your email for a password reset link</li>
+                            <li>Follow the link to create a new password</li>
+                        </ol>
+                        <p class="note">Note: Password reset links expire after 24 hours for security reasons.</p>
+                        <a href="#" class="faq-related-link">Watch video tutorial →</a>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary class="faq-question">
+                        <span class="faq-category-tag grades">Grades</span>
+                        When are grades typically posted?
+                    </summary>
+                    <div class="faq-answer">
+                        <p>Grades are posted according to the following schedule:</p>
+                        <ul>
+                            <li><strong>Midterm Grades:</strong> Within 1 week after midterm exams</li>
+                            <li><strong>Final Grades:</strong> Within 72 hours after final exam</li>
+                            <li><strong>Assignment Grades:</strong> Within 1-2 weeks of submission</li>
+                        </ul>
+                        <p>You'll receive email notifications when new grades are posted.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary class="faq-question">
+                        <span class="faq-category-tag technical">Technical</span>
+                        Why can't I log into the portal?
+                    </summary>
+                    <div class="faq-answer">
+                        <p>Common login issues and solutions:</p>
+                        <ul>
+                            <li><strong>Clear browser cache:</strong> Try clearing your browser's cookies and cache</li>
+                            <li><strong>Check caps lock:</strong> Passwords are case-sensitive</li>
+                            <li><strong>Browser compatibility:</strong> Use Chrome, Firefox, or Safari (latest versions)</li>
+                            <li><strong>Account lockout:</strong> After 5 failed attempts, accounts lock for 15 minutes</li>
+                        </ul>
+                        <p>If problems persist, please submit a support ticket.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary class="faq-question">
+                        <span class="faq-category-tag registration">Registration</span>
+                        How do I register for courses?
+                    </summary>
+                    <div class="faq-answer">
+                        <p>Course registration process:</p>
+                        <ol>
+                            <li>Meet with your academic advisor for course approval</li>
+                            <li>Log into the portal during your registration window</li>
+                            <li>Navigate to "Course Registration" in the Academic section</li>
+                            <li>Search and select your desired courses</li>
+                            <li>Confirm your registration and check for holds</li>
+                        </ol>
+                        <p><strong>Registration windows:</strong> Fall: April 1-30 | Spring: November 1-30</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary class="faq-question">
+                        <span class="faq-category-tag account">Account</span>
+                        How do I update my personal information?
+                    </summary>
+                    <div class="faq-answer">
+                        <p>To update your personal information:</p>
+                        <ul>
+                            <li><strong>Address/Phone:</strong> Update directly in the portal under "Profile Settings"</li>
+                            <li><strong>Legal Name Changes:</strong> Submit documentation to the Registrar's Office</li>
+                            <li><strong>Emergency Contact:</strong> Update in the portal under "Emergency Information"</li>
+                        </ul>
+                        <p>Changes to legal information require 3-5 business days for processing.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary class="faq-question">
+                        <span class="faq-category-tag grades">Grades</span>
+                        How do I request a transcript?
+                    </summary>
+                    <div class="faq-answer">
+                        <p>Transcript request options:</p>
+                        <ul>
+                            <li><strong>Official Transcripts:</strong> Request through the National Student Clearinghouse ($10 fee)</li>
+                            <li><strong>Unofficial Transcripts:</strong> Download PDF directly from your Academic Record page (free)</li>
+                        </ul>
+                        <p>Processing time: 3-5 business days for official transcripts.</p>
+                        <a href="#" class="faq-related-link">Request official transcript →</a>
+                    </div>
+                </details>
+            </div>
+
+            <div class="faq-footer">
+                <p>Can't find what you're looking for?</p>
+                <a href="#support-form" class="btn btn-primary">Contact Support</a>
+            </div>
+        </section>
+
+        <!-- Support Ticket Form -->
+        <section id="support-form" class="support-form-section" aria-labelledby="form-heading">
+            <h2 id="form-heading" class="section-title">Submit a Support Ticket</h2>
+            <p class="form-description">Fill out the form below and our support team will get back to you within 24 hours.</p>
+
+            <form class="support-ticket-form" action="#" method="POST" onsubmit="handleSupportSubmit(event)">
+                <fieldset>
+                    <legend class="visually-hidden">Support ticket details</legend>
+
+                    <!-- Contact Information -->
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="full-name">Full Name <span class="required">*</span></label>
+                            <input type="text" 
+                                   id="full-name" 
+                                   name="full-name" 
+                                   value="John Doe"
+                                   autocomplete="name"
+                                   required
+                                   aria-required="true">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address <span class="required">*</span></label>
+                            <input type="email" 
+                                   id="email" 
+                                   name="email" 
+                                   value="john.doe@university.edu"
+                                   autocomplete="email"
+                                   required
+                                   aria-required="true"
+                                   pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="student-id">Student ID <span class="required">*</span></label>
+                            <input type="text" 
+                                   id="student-id" 
+                                   name="student-id" 
+                                   value="202400123"
+                                   autocomplete="username"
+                                   required
+                                   aria-required="true"
+                                   pattern="[0-9]{9}"
+                                   title="Please enter your 9-digit student ID">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number (Optional)</label>
+                            <input type="tel" 
+                                   id="phone" 
+                                   name="phone" 
+                                   autocomplete="tel"
+                                   pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
+                                   placeholder="123-456-7890"
+                                   title="Format: 123-456-7890">
+                        </div>
+                    </div>
+
+                    <!-- Ticket Category -->
+                    <div class="form-group">
+                        <label for="category">Issue Category <span class="required">*</span></label>
+                        <select id="category" name="category" required aria-required="true">
+                            <option value="" disabled selected>Select a category</option>
+                            <option value="technical">Technical Support</option>
+                            <option value="academic">Academic Question</option>
+                            <option value="financial">Financial Aid</option>
+                            <option value="registration">Registration</option>
+                            <option value="grades">Grades & Transcripts</option>
+                            <option value="account">Account Issues</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <!-- Priority Level -->
+                    <div class="form-group">
+                        <fieldset>
+                            <legend class="form-label">Priority Level <span class="required">*</span></legend>
+                            <div class="radio-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="priority" value="low" required>
+                                    <span class="radio-custom"></span>
+                                    Low - General inquiry
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="priority" value="medium" checked>
+                                    <span class="radio-custom"></span>
+                                    Medium - Need assistance within 48 hours
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="priority" value="high">
+                                    <span class="radio-custom"></span>
+                                    High - Urgent issue (exam access, system down)
+                                </label>
+                            </div>
+                        </fieldset>
+                    </div>
+
+                    <!-- Subject -->
+                    <div class="form-group">
+                        <label for="subject">Subject <span class="required">*</span></label>
+                        <input type="text" 
+                               id="subject" 
+                               name="subject" 
+                               required 
+                               aria-required="true"
+                               placeholder="Brief summary of your issue"
+                               maxlength="100">
+                        <span class="helper-text">Keep it concise (max 100 characters)</span>
+                    </div>
+
+                    <!-- Description -->
+                    <div class="form-group">
+                        <label for="description">Description <span class="required">*</span></label>
+                        <textarea id="description" 
+                                  name="description" 
+                                  rows="6" 
+                                  required 
+                                  aria-required="true"
+                                  placeholder="Please provide detailed information about your issue..."
+                                  aria-describedby="description-help"></textarea>
+                        <span id="description-help" class="helper-text">
+                            Include steps to reproduce the issue, error messages, and what you've tried so far.
+                        </span>
+                    </div>
+
+                    <!-- Attachment -->
+                    <div class="form-group">
+                        <label for="attachment">Attach Screenshots or Files (Optional)</label>
+                        <div class="file-upload">
+                            <input type="file" 
+                                   id="attachment" 
+                                   name="attachment" 
+                                   accept=".jpg,.jpeg,.png,.gif,.pdf,.doc,.docx"
+                                   multiple>
+                            <span class="file-upload-hint">Supported: JPG, PNG, GIF, PDF, DOC (Max 5MB each)</span>
+                        </div>
+                    </div>
+
+                    <!-- Preferred Contact Method -->
+                    <div class="form-group">
+                        <fieldset>
+                            <legend class="form-label">Preferred Contact Method</legend>
+                            <div class="checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="contact-email" checked>
+                                    <span class="checkbox-custom"></span>
+                                    Email
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="contact-phone">
+                                    <span class="checkbox-custom"></span>
+                                    Phone
+                                </label>
+                            </div>
+                        </fieldset>
+                    </div>
+
+                    <!-- Urgent Notice -->
+                    <div class="form-notice urgent" role="alert">
+                        <span class="notice-icon" aria-hidden="true">⚠️</span>
+                        <div class="notice-content">
+                            <strong>For immediate emergencies:</strong> If this is a life-safety emergency, please call Campus Security at <a href="tel:+15551234567">(555) 123-4567</a> immediately.
+                        </div>
+                    </div>
+
+                    <!-- Form Actions -->
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Submit Ticket</button>
+                        <button type="reset" class="btn btn-secondary">Clear Form</button>
+                    </div>
+                </fieldset>
+            </form>
+        </section>
+
+        <!-- Alternative Contact Methods -->
+        <section class="contact-methods" aria-labelledby="contact-heading">
+            <h2 id="contact-heading" class="section-title">Other Ways to Get Help</h2>
+            
+            <div class="methods-grid">
+                <article class="method-card">
+                    <div class="method-icon" aria-hidden="true">💬</div>
+                    <h3 class="method-title">Live Chat</h3>
+                    <p class="method-description">Chat with a support representative instantly</p>
+                    <p class="method-availability">Available Mon-Fri, 9am-5pm</p>
+                    <button class="btn btn-secondary" onclick="startLiveChat()">Start Chat</button>
+                </article>
+
+                <article class="method-card">
+                    <div class="method-icon" aria-hidden="true">📞</div>
+                    <h3 class="method-title">Phone Support</h3>
+                    <p class="method-description">Call us for immediate assistance</p>
+                    <p class="method-availability">24/7 Support Line</p>
+                    <a href="tel:+15551234567" class="btn btn-secondary">(555) 123-4567</a>
+                </article>
+
+                <article class="method-card">
+                    <div class="method-icon" aria-hidden="true">🏢</div>
+                    <h3 class="method-title">Visit in Person</h3>
+                    <p class="method-description">Student Services Building, Room 101</p>
+                    <p class="method-availability">Mon-Fri, 8am-6pm</p>
+                    <a href="#" class="btn btn-secondary">Get Directions</a>
+                </article>
+
+                <article class="method-card">
+                    <div class="method-icon" aria-hidden="true">📱</div>
+                    <h3 class="method-title">Mobile App</h3>
+                    <p class="method-description">Get support on the go</p>
+                    <div class="app-badges">
+                        <a href="#" aria-label="Download on App Store">📱 App Store</a>
+                        <a href="#" aria-label="Get it on Google Play">📱 Google Play</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Support Hours -->
+        <aside class="support-hours" aria-label="Support hours">
+            <h3 class="support-hours-title">Support Hours</h3>
+            <dl class="hours-list">
+                <div class="hours-item">
+                    <dt>Monday - Friday:</dt>
+                    <dd>8:00 AM - 8:00 PM</dd>
+                </div>
+                <div class="hours-item">
+                    <dt>Saturday:</dt>
+                    <dd>10:00 AM - 4:00 PM</dd>
+                </div>
+                <div class="hours-item">
+                    <dt>Sunday:</dt>
+                    <dd>Closed</dd>
+                </div>
+                <div class="hours-item holiday">
+                    <dt>Holidays:</dt>
+                    <dd>Limited support (see calendar)</dd>
+                </div>
+            </dl>
+            <p class="response-time">Average response time: &lt; 4 hours during business hours</p>
+        </aside>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+        <div class="footer-content">
+            <section class="footer-section" aria-labelledby="resources-heading">
+                <h3 id="resources-heading" class="footer-heading">Resources</h3>
+                <ul class="footer-links" role="list">
+                    <li><a href="#" aria-label="Academic calendar">Academic Calendar</a></li>
+                    <li><a href="#" aria-label="Course catalog">Course Catalog</a></li>
+                    <li><a href="#" aria-label="University library">Library</a></li>
+                    <li><a href="#" aria-label="Writing center">Writing Center</a></li>
+                    <li><a href="#" aria-label="Knowledge base">Knowledge Base</a></li>
+                </ul>
+            </section>
+
+            <section class="footer-section" aria-labelledby="support-heading">
+                <h3 id="support-heading" class="footer-heading">Support</h3>
+                <ul class="footer-links" role="list">
+                    <li><a href="#" aria-label="Contact us">Contact Us</a></li>
+                    <li><a href="#" aria-label="Frequently asked questions">FAQs</a></li>
+                    <li><a href="#" aria-label="Technical support">Technical Support</a></li>
+                    <li><a href="#" aria-label="Report an issue">Report an Issue</a></li>
+                    <li><a href="#" aria-label="System status">System Status</a></li>
+                </ul>
+            </section>
+
+            <section class="footer-section" aria-labelledby="social-heading">
+                <h3 id="social-heading" class="footer-heading">Connect With Us</h3>
+                <ul class="social-links" role="list">
+                    <li>
+                        <a href="#" aria-label="Follow us on Facebook" rel="noopener noreferrer">
+                            <span class="social-icon" aria-hidden="true">📘</span> Facebook
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" aria-label="Follow us on Twitter" rel="noopener noreferrer">
+                            <span class="social-icon" aria-hidden="true">🐦</span> Twitter
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" aria-label="Follow us on Instagram" rel="noopener noreferrer">
+                            <span class="social-icon" aria-hidden="true">📷</span> Instagram
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" aria-label="Connect on LinkedIn" rel="noopener noreferrer">
+                            <span class="social-icon" aria-hidden="true">💼</span> LinkedIn
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" aria-label="Subscribe to YouTube" rel="noopener noreferrer">
+                            <span class="social-icon" aria-hidden="true">▶️</span> YouTube
+                        </a>
+                    </li>
+                </ul>
+            </section>
+        </div>
+
+        <div class="footer-legal">
+            <p class="copyright">&copy; 2024 Online Student Portal. All rights reserved.</p>
+            <nav class="legal-links" aria-label="Legal links">
+                <ul role="list">
+                    <li><a href="#" aria-label="Privacy policy">Privacy Policy</a></li>
+                    <li><span class="separator" aria-hidden="true">|</span></li>
+                    <li><a href="#" aria-label="Terms of service">Terms of Service</a></li>
+                    <li><span class="separator" aria-hidden="true">|</span></li>
+                    <li><a href="#" aria-label="Cookie policy">Cookie Policy</a></li>
+                    <li><span class="separator" aria-hidden="true">|</span></li>
+                    <li><a href="#" aria-label="Accessibility statement">Accessibility</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button class="back-to-top" aria-label="Back to top" hidden>↑</button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

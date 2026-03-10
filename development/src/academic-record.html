@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Student Portal | Academic Record</title>
+    <meta name="description" content="View your complete academic history, including grades, credits, and degree progress tracking.">
+    <meta name="keywords" content="academic record, grades, transcript, GPA, student progress">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Skip navigation link for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="site-header" role="banner">
+        <nav class="main-navigation" role="navigation" aria-label="Main navigation">
+            <!-- Mobile menu button (for responsive design) -->
+            <button class="mobile-menu-toggle" aria-expanded="false" aria-controls="main-menu" aria-label="Toggle navigation menu">
+                <span class="hamburger-icon"></span>
+                <span class="hamburger-icon"></span>
+                <span class="hamburger-icon"></span>
+            </button>
+
+            <!-- Primary Navigation -->
+            <ul class="nav-left" id="main-menu">
+                <li><a href="index.html" class="logo" aria-label="Student Portal Home">
+                    <span class="logo-icon" aria-hidden="true">📚</span> 
+                    <span class="logo-text">Student Portal</span>
+                </a></li>
+            </ul>
+
+            <!-- Secondary Navigation -->
+            <ul class="nav-right">
+                <li><a href="index.html">Dashboard</a></li>
+                <li><a href="academic-record.html" class="active" aria-current="page">Academic Record</a></li>
+                <li><a href="help-support.html">Help & Support</a></li>
+            </ul>
+
+            <!-- User menu -->
+            <div class="user-menu">
+                <button class="user-menu-button" aria-expanded="false" aria-label="User menu" aria-haspopup="true">
+                    <span class="user-avatar" aria-hidden="true">👤</span>
+                    <span class="user-name">John Doe</span>
+                    <span class="dropdown-icon" aria-hidden="true">▼</span>
+                </button>
+                <!-- Dropdown menu (can be expanded) -->
+                <ul class="user-dropdown" hidden>
+                    <li><a href="#">Profile</a></li>
+                    <li><a href="#">Settings</a></li>
+                    <li><a href="#">Logout</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content" role="main">
+        <!-- Welcome Banner -->
+        <div class="welcome-banner" role="status" aria-label="Welcome message">
+            <p>Welcome back, John! You have <span class="notification-badge">2</span> new notifications.</p>
+        </div>
+
+        <!-- Page Header -->
+        <div class="page-header">
+            <div class="header-content">
+                <h1 class="page-title">Academic Record</h1>
+                <p class="page-description">View your complete academic history and progress toward degree completion.</p>
+            </div>
+            <div class="header-actions">
+                <button class="btn btn-secondary" aria-label="Download transcript as PDF">
+                    <span aria-hidden="true">📄</span> Download PDF
+                </button>
+                <button class="btn btn-primary" aria-label="Print academic record">
+                    <span aria-hidden="true">🖨️</span> Print
+                </button>
+            </div>
+        </div>
+
+        <!-- Academic Summary Cards -->
+        <section class="academic-summary" aria-labelledby="summary-heading">
+            <h2 id="summary-heading" class="visually-hidden">Academic Summary</h2>
+            
+            <div class="summary-grid">
+                <article class="summary-card">
+                    <h3 class="summary-title">Cumulative GPA</h3>
+                    <p class="summary-value" aria-label="Cumulative GPA: 3.8 out of 4.0">3.8</p>
+                    <p class="summary-trend positive">↑ +0.2 from last semester</p>
+                </article>
+
+                <article class="summary-card">
+                    <h3 class="summary-title">Total Credits</h3>
+                    <p class="summary-value" aria-label="60 credits completed">60</p>
+                    <p class="summary-subtitle">of 120 required</p>
+                    <div class="progress-meter" role="progressbar" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100" aria-label="Degree completion: 50%">
+                        <span class="meter-fill" style="width: 50%"></span>
+                    </div>
+                </article>
+
+                <article class="summary-card">
+                    <h3 class="summary-title">Major GPA</h3>
+                    <p class="summary-value" aria-label="Major GPA: 3.9 out of 4.0">3.9</p>
+                    <p class="summary-subtitle">Computer Science</p>
+                </article>
+
+                <article class="summary-card">
+                    <h3 class="summary-title">Academic Standing</h3>
+                    <p class="summary-value good-standing">Good Standing</p>
+                    <p class="summary-subtitle">Dean's List: Fall 2023</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Academic Record Table -->
+        <section class="academic-records" aria-labelledby="records-heading">
+            <h2 id="records-heading" class="section-title">Course History</h2>
+
+            <!-- Year Filter/Tabs -->
+            <div class="record-filters" role="tablist" aria-label="Filter by academic year">
+                <button class="filter-btn active" role="tab" aria-selected="true" aria-controls="all-courses">All Years</button>
+                <button class="filter-btn" role="tab" aria-selected="false" aria-controls="year-1">Year 1</button>
+                <button class="filter-btn" role="tab" aria-selected="false" aria-controls="year-2">Year 2</button>
+                <button class="filter-btn" role="tab" aria-selected="false" aria-controls="year-3">Year 3</button>
+            </div>
+
+            <!-- Academic Records Table -->
+            <div class="table-container" role="region" aria-labelledby="records-heading" tabindex="0">
+                <table class="academic-table">
+                    <caption class="visually-hidden">List of completed courses with grades and credits</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Course Code</th>
+                            <th scope="col">Course Name</th>
+                            <th scope="col">Credits</th>
+                            <th scope="col">Grade</th>
+                            <th scope="col">Semester</th>
+                            <th scope="col">Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Year 1 - Fall Semester -->
+                        <tr class="semester-header">
+                            <th colspan="6" scope="colgroup">Year 1 - Fall Semester 2023</th>
+                        </tr>
+                        <tr>
+                            <td><span class="course-code">CS101</span></td>
+                            <td><span class="course-name">Introduction to Programming</span></td>
+                            <td class="text-center">3</td>
+                            <td class="grade-cell">
+                                <span class="grade-badge grade-a">A</span>
+                                <span class="grade-value">(92%)</span>
+                            </td>
+                            <td>Fall 2023</td>
+                            <td><span class="status-badge completed">Completed</span></td>
+                        </tr>
+                        <tr>
+                            <td><span class="course-code">MATH150</span></td>
+                            <td><span class="course-name">Calculus I</span></td>
+                            <td class="text-center">4</td>
+                            <td class="grade-cell">
+                                <span class="grade-badge grade-a">A-</span>
+                                <span class="grade-value">(89%)</span>
+                            </td>
+                            <td>Fall 2023</td>
+                            <td><span class="status-badge completed">Completed</span></td>
+                        </tr>
+                        <tr>
+                            <td><span class="course-code">ENG101</span></td>
+                            <td><span class="course-name">Academic Writing</span></td>
+                            <td class="text-center">3</td>
+                            <td class="grade-cell">
+                                <span class="grade-badge grade-b">B+</span>
+                                <span class="grade-value">(87%)</span>
+                            </td>
+                            <td>Fall 2023</td>
+                            <td><span class="status-badge completed">Completed</span></td>
+                        </tr>
+                        <tr class="semester-summary">
+                            <td colspan="2" class="text-right">Semester GPA:</td>
+                            <td colspan="4"><span class="semester-gpa">3.7</span> (10 credits)</td>
+                        </tr>
+
+                        <!-- Year 1 - Spring Semester -->
+                        <tr class="semester-header">
+                            <th colspan="6" scope="colgroup">Year 1 - Spring Semester 2024</th>
+                        </tr>
+                        <tr>
+                            <td><span class="course-code">CS201</span></td>
+                            <td><span class="course-name">Data Structures</span></td>
+                            <td class="text-center">3</td>
+                            <td class="grade-cell">
+                                <span class="grade-badge grade-a">A</span>
+                                <span class="grade-value">(94%)</span>
+                            </td>
+                            <td>Spring 2024</td>
+                            <td><span class="status-badge completed">Completed</span></td>
+                        </tr>
+                        <tr>
+                            <td><span class="course-code">MATH250</span></td>
+                            <td><span class="course-name">Calculus II</span></td>
+                            <td class="text-center">4</td>
+                            <td class="grade-cell">
+                                <span class="grade-badge grade-b">B+</span>
+                                <span class="grade-value">(86%)</span>
+                            </td>
+                            <td>Spring 2024</td>
+                            <td><span class="status-badge completed">Completed</span></td>
+                        </tr>
+                        <tr>
+                            <td><span class="course-code">PHYS101</span></td>
+                            <td><span class="course-name">Physics I</span></td>
+                            <td class="text-center">4</td>
+                            <td class="grade-cell">
+                                <span class="grade-badge grade-b">B</span>
+                                <span class="grade-value">(83%)</span>
+                            </td>
+                            <td>Spring 2024</td>
+                            <td><span class="status-badge completed">Completed</span></td>
+                        </tr>
+                        <tr class="semester-summary">
+                            <td colspan="2" class="text-right">Semester GPA:</td>
+                            <td colspan="4"><span class="semester-gpa">3.5</span> (11 credits)</td>
+                        </tr>
+
+                        <!-- Current Year - Fall Semester (In Progress) -->
+                        <tr class="semester-header current">
+                            <th colspan="6" scope="colgroup">Year 2 - Fall Semester 2024 (Current)</th>
+                        </tr>
+                        <tr>
+                            <td><span class="course-code">CS301</span></td>
+                            <td><span class="course-name">Algorithms</span></td>
+                            <td class="text-center">3</td>
+                            <td class="grade-cell">
+                                <span class="grade-badge in-progress">In Progress</span>
+                            </td>
+                            <td>Fall 2024</td>
+                            <td><span class="status-badge ongoing">Ongoing</span></td>
+                        </tr>
+                        <tr>
+                            <td><span class="course-code">MATH350</span></td>
+                            <td><span class="course-name">Linear Algebra</span></td>
+                            <td class="text-center">3</td>
+                            <td class="grade-cell">
+                                <span class="grade-badge in-progress">In Progress</span>
+                            </td>
+                            <td>Fall 2024</td>
+                            <td><span class="status-badge ongoing">Ongoing</span></td>
+                        </tr>
+                        <tr>
+                            <td><span class="course-code">STAT201</span></td>
+                            <td><span class="course-name">Probability & Statistics</span></td>
+                            <td class="text-center">3</td>
+                            <td class="grade-cell">
+                                <span class="grade-badge in-progress">In Progress</span>
+                            </td>
+                            <td>Fall 2024</td>
+                            <td><span class="status-badge ongoing">Ongoing</span></td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr class="table-footer">
+                            <th scope="row" colspan="2">Total Summary:</th>
+                            <td class="text-center"><strong>20</strong></td>
+                            <td colspan="3">Cumulative GPA: <strong class="cumulative-gpa">3.8</strong></td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+
+            <!-- Legend for grade badges -->
+            <div class="table-legend" aria-label="Grade legend">
+                <h3 class="legend-title">Grade Scale:</h3>
+                <ul class="legend-list">
+                    <li><span class="legend-dot grade-a"></span> A (90-100%)</li>
+                    <li><span class="legend-dot grade-b"></span> B (80-89%)</li>
+                    <li><span class="legend-dot grade-c"></span> C (70-79%)</li>
+                    <li><span class="legend-dot in-progress"></span> In Progress</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Degree Progress Section -->
+        <section class="degree-progress" aria-labelledby="degree-heading">
+            <h2 id="degree-heading" class="section-title">Degree Progress</h2>
+            
+            <div class="progress-categories">
+                <article class="category-card">
+                    <h3 class="category-title">Major Requirements</h3>
+                    <div class="category-progress">
+                        <div class="progress-label">
+                            <span>Completed: 30 credits</span>
+                            <span>45%</span>
+                        </div>
+                        <div class="progress-meter" role="progressbar" aria-valuenow="45" aria-valuemin="0" aria-valuemax="100">
+                            <span class="meter-fill" style="width: 45%"></span>
+                        </div>
+                    </div>
+                    <ul class="requirement-list">
+                        <li class="completed">✓ CS Core (24/48 credits)</li>
+                        <li class="completed">✓ Math Requirements (6/18 credits)</li>
+                        <li class="pending">○ Electives (0/15 credits)</li>
+                    </ul>
+                </article>
+
+                <article class="category-card">
+                    <h3 class="category-title">General Education</h3>
+                    <div class="category-progress">
+                        <div class="progress-label">
+                            <span>Completed: 24 credits</span>
+                            <span>60%</span>
+                        </div>
+                        <div class="progress-meter" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
+                            <span class="meter-fill" style="width: 60%"></span>
+                        </div>
+                    </div>
+                    <ul class="requirement-list">
+                        <li class="completed">✓ Writing (6/6 credits)</li>
+                        <li class="completed">✓ Sciences (8/8 credits)</li>
+                        <li class="pending">○ Humanities (4/10 credits)</li>
+                        <li class="pending">○ Social Sciences (6/16 credits)</li>
+                    </ul>
+                </article>
+
+                <article class="category-card">
+                    <h3 class="category-title">Electives & Others</h3>
+                    <div class="category-progress">
+                        <div class="progress-label">
+                            <span>Completed: 6 credits</span>
+                            <span>20%</span>
+                        </div>
+                        <div class="progress-meter" role="progressbar" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100">
+                            <span class="meter-fill" style="width: 20%"></span>
+                        </div>
+                    </div>
+                    <ul class="requirement-list">
+                        <li class="completed">✓ Free Electives (6/30 credits)</li>
+                        <li class="pending">○ Minor Courses (0/18 credits)</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- Academic Notes/Advisor Message -->
+        <aside class="academic-notes" aria-label="Academic notes">
+            <div class="note-card">
+                <h3 class="note-title">
+                    <span class="note-icon" aria-hidden="true">📌</span>
+                    Advisor Notes
+                </h3>
+                <p class="note-content">You're making excellent progress! Consider adding a minor in Mathematics - you've already completed several required courses.</p>
+                <a href="#" class="note-link">Schedule advising appointment →</a>
+            </div>
+            
+            <div class="note-card warning">
+                <h3 class="note-title">
+                    <span class="note-icon" aria-hidden="true">⚠️</span>
+                    Registration Reminder
+                </h3>
+                <p class="note-content">Spring 2025 registration opens November 15. Meet with your advisor to plan your courses.</p>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+        <div class="footer-content">
+            <section class="footer-section" aria-labelledby="resources-heading">
+                <h3 id="resources-heading" class="footer-heading">Resources</h3>
+                <ul class="footer-links" role="list">
+                    <li><a href="#" aria-label="Academic calendar">Academic Calendar</a></li>
+                    <li><a href="#" aria-label="Course catalog">Course Catalog</a></li>
+                    <li><a href="#" aria-label="University library">Library</a></li>
+                    <li><a href="#" aria-label="Writing center">Writing Center</a></li>
+                </ul>
+            </section>
+
+            <section class="footer-section" aria-labelledby="support-heading">
+                <h3 id="support-heading" class="footer-heading">Support</h3>
+                <ul class="footer-links" role="list">
+                    <li><a href="#" aria-label="Contact us">Contact Us</a></li>
+                    <li><a href="#" aria-label="Frequently asked questions">FAQs</a></li>
+                    <li><a href="#" aria-label="Technical support">Technical Support</a></li>
+                    <li><a href="#" aria-label="Report an issue">Report an Issue</a></li>
+                </ul>
+            </section>
+
+            <section class="footer-section" aria-labelledby="social-heading">
+                <h3 id="social-heading" class="footer-heading">Connect With Us</h3>
+                <ul class="social-links" role="list">
+                    <li>
+                        <a href="#" aria-label="Follow us on Facebook" rel="noopener noreferrer">
+                            <span class="social-icon" aria-hidden="true">📘</span> Facebook
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" aria-label="Follow us on Twitter" rel="noopener noreferrer">
+                            <span class="social-icon" aria-hidden="true">🐦</span> Twitter
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" aria-label="Follow us on Instagram" rel="noopener noreferrer">
+                            <span class="social-icon" aria-hidden="true">📷</span> Instagram
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" aria-label="Connect on LinkedIn" rel="noopener noreferrer">
+                            <span class="social-icon" aria-hidden="true">💼</span> LinkedIn
+                        </a>
+                    </li>
+                </ul>
+            </section>
+        </div>
+
+        <div class="footer-legal">
+            <p class="copyright">&copy; 2024 Online Student Portal. All rights reserved.</p>
+            <nav class="legal-links" aria-label="Legal links">
+                <ul role="list">
+                    <li><a href="#" aria-label="Privacy policy">Privacy Policy</a></li>
+                    <li><span class="separator" aria-hidden="true">|</span></li>
+                    <li><a href="#" aria-label="Terms of service">Terms of Service</a></li>
+                    <li><span class="separator" aria-hidden="true">|</span></li>
+                    <li><a href="#" aria-label="Cookie policy">Cookie Policy</a></li>
+                    <li><span class="separator" aria-hidden="true">|</span></li>
+                    <li><a href="#" aria-label="Accessibility statement">Accessibility</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button class="back-to-top" aria-label="Back to top" hidden>↑</button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
