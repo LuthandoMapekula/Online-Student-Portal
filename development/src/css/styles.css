@@ -1,0 +1,113 @@
+/* @import url(); */
+
+/* Global Styles & Variable definitions */
+:root {
+    /* Brand Palette */
+    --primary-color: #222222;
+    --secondary-color: #FF9E0F;
+    --secondary-color-light: #FFB84D;
+    --secondary-color-dark: #CC7E00;
+    --accent-color:  #F25623;
+    --accent-color-dark: #C1451C;
+    --danger-color:  #D7263D; 
+    --success-color:  #00F5A0;
+    --background-color: #F5F5F5;
+    --text-color:#222222;
+    --text-color-inverse: #FFFFFF; 
+
+    /* Typography */
+    --font-family: 'Arial', sans-serif;
+    --font-size-base: 16px;
+    --font-size-lg: 18px;
+
+    /* Spacing */
+    --spacing-xs: 0.25rem;
+    --spacing-sm: 0.5rem;
+    --spacing-md: 1rem;
+    --spacing-lg: 1.5rem;
+    --spacing-xl: 2rem;
+    
+    /* Border Radius */
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 10px;
+    --radius-xl: 20px;
+    --radius-full: 999px;
+    
+    /* Shadows */
+    --shadow-sm: 0 2px 5px rgba(0,0,0,0.05);
+    --shadow-md: 0 4px 10px rgba(0,0,0,0.1);
+    --shadow-lg: 0 5px 20px rgba(0,0,0,0.15);
+    --shadow-xl: 0 10px 30px rgba(0,0,0,0.2);
+    
+}
+
+/* Page specific styles: Login */
+
+/* Page specific styles: Homepage/Index */
+
+/* Page specific styles: Academic record */
+
+/* Academic record: Print styles */
+@media print {
+    .site-header, .site-footer, .welcome-banner, .back-to-top, .nav-menu, {
+        display: none;
+        color: #000000;
+        font-size: 12pt;
+    }
+    .academic-table, th, td {
+        border: 1px solid #000 !important;
+        color: #000 !important;
+    }
+    .grade-badge, .status-badge {
+        background: none !important;
+        color: #000 !important;
+        border: 1px solid #000;
+        }
+    .no-print {
+        display: none;
+    }
+}
+
+/* Page specific styles: Help/Support */
+
+/* Responsive Design: Mobile to Desktop */
+@media (max-width: 1200px) {
+    /* Desktop styles */
+}
+@media (max-width: 992px) {
+    /* Tablet styles */
+}
+@media (max-width: 768px) {
+    /* Mobile styles */
+}
+@media (max-width: 576px) {
+    /* Small mobile styles */
+}
+@media (max-width: 400px) {
+    /* Extra small mobile styles */
+}
+
+/* UI Design: Visual Modes */
+/* UI Dark Mode */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --background-color: #222222;
+        --text-color: #FFFFFF;
+        --primary-color: #FFFFFF;
+        --secondary-color: #FF9E0F;
+        --accent-color:  #F25623;
+    }
+}
+
+/* UI High Contrast Mode */
+@media (prefers-contrast: high) {
+    :root {
+        --background-color: #000000;
+        --text-color: #FFFFFF;
+        --primary-color: #FFFFFF;
+        --secondary-color: #FF9E0F;
+        --accent-color:  #F25623;
+    }
+}
+
